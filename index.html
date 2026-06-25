@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bursar Guardrail — Financial Aid Risk Warnings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <strong>Bursar Guardrail</strong>
+      <a href="docs/PRD.md">PRD</a>
+      <a href="docs/CEO_REVIEW.md">CEO Review</a>
+      <a href="research/notes.md">Research</a>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">Community college retention infrastructure</p>
+        <h1>Warn students before a course change breaks their financial aid.</h1>
+        <p class="lede">Bursar Guardrail connects enrollment events, aid rules, and advisor workflows so Pell-dependent students see grant risk before they drop, withdraw, or fall below SAP thresholds.</p>
+        <div class="cta-row">
+          <a class="button" href="#dashboard">View prototype dashboard</a>
+          <a class="button secondary" href="docs/OFFICE_HOURS.md">Read diagnostic</a>
+        </div>
+      </div>
+      <div class="warning-card">
+        <div class="student-top"><span>Live student warning</span><b>RED</b></div>
+        <h2>Dropping BIO-102 may put $1,420 at risk.</h2>
+        <p>You would move from 12 to 9 credits before the census date. Your Pell/state grant package may be recalculated.</p>
+        <ul>
+          <li>Talk to Aid Advisor: Maria Chen</li>
+          <li>Safer option: swap into 3-credit online section</li>
+          <li>Deadline: 4:00 PM Friday</li>
+        </ul>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <article><span>Opportunity</span><strong>8/10</strong><small>Strong</small></article>
+      <article><span>Problem pain</span><strong>9/10</strong><small>Severe</small></article>
+      <article><span>Why now</span><strong>9/10</strong><small>Perfect timing</small></article>
+      <article><span>Keyword growth</span><strong>+662%</strong><small>Federal aid estimator</small></article>
+    </section>
+
+    <section class="split">
+      <div>
+        <p class="eyebrow">ICP + JTBD</p>
+        <h2>Built for Pell-heavy community colleges.</h2>
+        <p>The first customer is a 3K–15K student community college where one surprise bill can mean a student disappears. Buyers care about retention, compliance, appeal workload, and trust.</p>
+      </div>
+      <div class="jtbd">“When a funded student is about to change enrollment, tell us the aid consequence, the rule behind it, and the fastest safe intervention.”</div>
+    </section>
+
+    <section id="dashboard" class="dashboard">
+      <div class="dash-head">
+        <div>
+          <p class="eyebrow">Advisor command center</p>
+          <h2>Risk queue for Add/Drop Week</h2>
+        </div>
+        <button id="simulate">Simulate new risk event</button>
+      </div>
+      <div class="dash-grid">
+        <div class="panel wide">
+          <h3>High-risk students</h3>
+          <table>
+            <thead><tr><th>Student</th><th>Trigger</th><th>Aid at risk</th><th>Owner</th><th>Status</th></tr></thead>
+            <tbody id="riskRows"></tbody>
+          </table>
+        </div>
+        <div class="panel">
+          <h3>Term KPIs</h3>
+          <div class="kpi"><span>Warnings shown</span><b id="warnings">184</b></div>
+          <div class="kpi"><span>Red cases</span><b id="redCases">39</b></div>
+          <div class="kpi"><span>Changes modified</span><b>31%</b></div>
+          <div class="kpi"><span>Estimated aid protected</span><b>$96.4K</b></div>
+        </div>
+        <div class="panel visual">
+          <h3>Workflow mockup</h3>
+          <div class="flow"><span>SIS event</span><i>→</i><span>Rules engine</span><i>→</i><span>Student warning</span><i>→</i><span>Advisor case</span><i>→</i><span>ROI report</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer">
+      <p class="eyebrow">Offer ladder</p>
+      <h2>Land with audit, expand into compliance infrastructure.</h2>
+      <div class="cards">
+        <article><strong>Free</strong><h3>Aid Risk Scenario Simulator</h3><p>Public tool for students and schools to test common course-load changes.</p></article>
+        <article><strong>$99/mo pilot</strong><h3>Aid Impact Alert Pilot</h3><p>Basic alerts, advisor dashboard, CSV import, and outcome logging.</p></article>
+        <article><strong>$3–$5/student/year</strong><h3>Decision Helper Pro</h3><p>SIS integrations, rule packs, audit trails, ROI reports, and routing.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Educational build plan based on a public Ideabrowser idea page. No private email text, tracking links, or secrets are included.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
